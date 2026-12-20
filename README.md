@@ -1,6 +1,6 @@
 # k-language-tfidf
 
-K1754 · 词频向量 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1754 · 词频向量 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 平滑 TF-IDF 词频-逆文档频率权重计算器，校验文档总数与词项文档频次范围 1 <= df <= total_docs。
 
@@ -11,7 +11,7 @@ K1754 · 词频向量 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import language_tfidf;`：
 
 ```sh
-k add kense-labs/k-language-tfidf --version "^0.1.0"
+k add kense-labs/k-language-tfidf --version "^0.1.1"
 k lock
 k audit
 ```
