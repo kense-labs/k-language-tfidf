@@ -1,0 +1,8 @@
+{
+  "scope": "平滑 TF-IDF 词频-逆文档频率权重计算器，校验文档总数与词项文档频次范围 1 <= df <= total_docs。",
+  "domain": "词频 tf、文档频次 df 与总文档数 N 组合共 24 组状态，保证 TF-IDF 非负且稀有词权重更高。",
+  "mutant": [
+    "    if total_docs < 1 || df < 1 || df > total_docs || tf < 0 {",
+    "    if total_docs < 1 || df < 1 || df >= total_docs || tf < 0 {"
+  ]
+}
