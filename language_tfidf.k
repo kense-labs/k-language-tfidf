@@ -2,7 +2,7 @@ namespace language_tfidf;
 
 import std;
 import math;
-import .internal.core;
+import .internal.language_tfidf_core;
 
 struct TfidfVal {
     ok:     bool = false,
@@ -20,6 +20,6 @@ fn term_weights(tf: i64, df: i64, total_docs: i64) -> TfidfVal {
     if total_docs < 1 || df < 1 || df > total_docs || tf < 0 {
         return TfidfVal { ok: false, rc: 1, .. };
     }
-    let idf = core::smooth_idf(df, total_docs);
+    let idf = language_tfidf_core::smooth_idf(df, total_docs);
     return TfidfVal { ok: true, rc: 0, idf: idf, weight: (tf * 1.0) * idf };
 }
